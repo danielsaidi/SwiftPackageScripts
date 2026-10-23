@@ -43,6 +43,9 @@ on:
         type: choice
         options:
           - none
+          - patch
+          - minor
+          - major
           - custom
         default: none
       custom_version:
